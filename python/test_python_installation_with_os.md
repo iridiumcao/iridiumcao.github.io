@@ -8,7 +8,7 @@ Most of the time, the OS would integrate Python in some version. We can check th
 
 ## Environment
 
-### MacOS
+### macOS
 
 ``` plaintext
 % python --version

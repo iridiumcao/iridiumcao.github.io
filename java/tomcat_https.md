@@ -72,7 +72,7 @@ keytool -import -alias tomcat -keystore keystore.jks -file yourcertificate.crt
 
 **示例配置**
 
-将前面生成的密钥文件移动到 `{tomcat_home}/conf/keystore.jdk`，在 `<Service>` 标签内添加以下内容：（取消 `<Connector port="8443"...` 的注释再修改即可）
+将前面生成的密钥文件移动到 `{tomcat_home}/conf/keystore.jds`，在 `<Service>` 标签内添加以下内容：（取消 `<Connector port="8443"...` 的注释再修改即可）
 
 ```xml
 <Connector port="8443" protocol="org.apache.coyote.http11.Http11NioProtocol"

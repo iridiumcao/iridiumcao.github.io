@@ -3,14 +3,14 @@
 [返回目录](index_zh.md)
 
 按：今天在查关于 PostgreSQL 序列的资料时，看到一篇特别好的文章 [PostgreSQL Sequences, NEON](https://neon.tech/postgresql/postgresql-tutorial/postgresql-sequences)，特此编译如下。
-   
+
 概述：在这篇教程中，你将学会 PostgreSQL 序列的概念以及如何使用序列对象创建一个由数字组成的序列。
 
 ## PostgreSQL 序列介绍
 
 在 PostgreSQL 中，序列(sequence)是一个数据库对象，它允许你生成由不同数字构成的一个序列。
 
-典型地，你用序列去为表中的主键生成唯一的标识，甚至你还可以用序列去跨表生成唯一标志！
+典型地，你用序列去为表中的主键生成唯一的标识，甚至你还可以用序列去跨表生成唯一标识！
 
 你可以使用 `CREATE SEQUENCE` 指令创建一个新的序列。
 
@@ -78,7 +78,7 @@ CREATE SEQUENCE [ IF NOT EXISTS ] sequence_name
 
 ### 1) 创建一个递增序列
 
-这个语句使用 `CREATE SEQUENCE` 创建一个新的递增序列，它从100开始，并且每次增加5.
+这个语句使用 `CREATE SEQUENCE` 创建一个新的递增序列，它从100开始，每次增加5.
 
 ```sql
 CREATE SEQUENCE mysequence

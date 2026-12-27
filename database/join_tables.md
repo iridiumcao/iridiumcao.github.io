@@ -8,7 +8,7 @@
 
 ## 1. 交叉连接
 
-它的返回就是两表的[笛卡尔积](https://sites.google.com/site/iridiumsite/it/database/cartesian-product)了. 表是记录(行)的集合, 两表可作笛卡尔运算. 
+它的返回就是两表的[笛卡尔积](https://sites.google.com/site/iridiumsite/it/database/cartesian-product)了. 表是记录(行)的集合, 两表可作笛卡尔运算.
 
 ## 2. 内连接(inner join)
 
@@ -52,6 +52,7 @@ select distinct t1.kname
 
 对于+号, 可以理解为有+号的一边出现了NULL, 也可以作为合法的条件
 外连接的限制：
+
 1. 外连接符只能出现在信息缺少的那边
 2. 在条件中, 不能用 IN 或者 OR 做连接符(TODO 暂无体会)
 
@@ -67,7 +68,7 @@ select distinct t1.kname
 
 某天, 新同事 ZGD 问 Oracle 查询语句 where 条件里的(+)是什么意思, 我知道是外连接, 不过一下又搞不清楚, 虽然很快 Google 到, 但还是缺乏整体把握, 遂找到维基条目 Join 细读, 读完, 感觉通了, 终于对连接了然于心了. 顺带给这个维基条目建了一个中文版, 目前翻译到"实现"部分, 感觉有点难度了, 希望这个周末搞定.
 
-原先打算给用两张表给一个实例, 但看完维基条目之后, 觉得无甚必要了.
+原先打算用两张表举一个实例, 但看完维基条目之后, 觉得无甚必要了.
 
 ## 6. 参考
 

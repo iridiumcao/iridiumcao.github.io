@@ -22,7 +22,7 @@
 
 ![xiang「象」的笔顺](images/xiang.png)
 
-上面的笔顺图和两字的笔顺演示可参：
+上面的笔顺图和三字的笔顺演示可参：
 
 1. 「延」<http://bihua.51240.com/e5bbb6__bihuachaxun/>
 2. 「考」<http://bihua.51240.com/e88083__bihuachaxun/>
